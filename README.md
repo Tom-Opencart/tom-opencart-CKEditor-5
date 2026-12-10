@@ -52,4 +52,4 @@
 
 Код модуля: GPL-2.0-or-later. CKEditor 5: GPL-2.0-or-later. Тексты лицензий лежат в архиве в `upload/admin/view/javascript/ckeditor5/` (`COPYING.GPL`, `LICENSE.md`, `LICENSE-MODULE.txt`).
 
-Автор: Tom. Страница модуля: https://opencartforum.com.ru/
+Автор: Tom. Страница модуля: https://liveopencart.ru/opencart-moduli-shablony/moduli/adminka/tekstovyiy-redaktor-ckeditor-5

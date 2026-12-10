@@ -51,4 +51,4 @@ Tested on LiveStore 3.0.4.5 with PHP 7.4; the hook logic was cross-checked again
 
 Module code: GPL-2.0-or-later. CKEditor 5: GPL-2.0-or-later. License texts ship in the archive under `upload/admin/view/javascript/ckeditor5/` (`COPYING.GPL`, `LICENSE.md`, `LICENSE-MODULE.txt`).
 
-Author: Tom. Module page: https://opencartforum.com.ru/
+Author: Tom. Module page: https://liveopencart.ru/opencart-moduli-shablony/moduli/adminka/tekstovyiy-redaktor-ckeditor-5
