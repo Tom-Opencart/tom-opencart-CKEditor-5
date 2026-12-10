@@ -1,0 +1,47 @@
+:root {
+	--ck-color-base-background: hsl(0, 0%, 100%);
+	--ck-color-base-foreground: #f6f6f6;
+	--ck-color-base-border: hsl(210, 22%, 85%);
+	--ck-color-base-border-light: hsl(210, 22%, 90%);
+	--ck-color-base-text: hsl(0, 0%, 20%);
+	--ck-color-base-hover: hsl(205, 70%, 95%);
+	--ck-color-base-hover-strong: hsl(205, 60%, 90%);
+	--ck-color-base-selected: hsl(205, 75%, 90%);
+	--ck-color-base-selected-hover: hsl(205, 75%, 86%);
+	--ck-color-base-action: hsl(200, 80%, 55%);
+	--ck-color-base-action-hover: hsl(200, 80%, 47%);
+	--ck-color-base-focus: hsl(205, 85%, 75%);
+	--ck-color-base-focus-shadow: hsla(205, 85%, 65%, .35);
+	--ck-color-surface-container: #f6f6f6;
+	--ck-color-surface-control: hsl(0, 0%, 100%);
+	--ck-color-text-accent: hsl(200, 80%, 40%);
+	--ck-color-border-container: hsl(210, 22%, 85%);
+	--ck-color-border-control: hsl(0, 0%, 85%);
+	--ck-editor-frame-border-color: hsl(210, 22%, 85%);
+	--ck-radius-base: 4px;
+	--ck-border-radius-surface: 4px;
+}
+
+.ck.ck-toolbar {
+	background: #f6f6f6;
+	border: 1px solid hsl(210, 22%, 85%);
+	border-bottom: 2px solid hsl(200, 80%, 55%);
+}
+
+.ck.ck-toolbar .ck-button:not(.ck-disabled):hover {
+	background: hsl(205, 70%, 92%);
+}
+
+.ck.ck-toolbar .ck-button.ck-on {
+	background: hsl(200, 80%, 55%);
+	color: hsl(0, 0%, 100%);
+}
+
+.ck.ck-editor__editable:not(.ck-editor__nested-editable) {
+	border: 1px solid hsl(210, 22%, 85%);
+	border-top: 0;
+}
+
+.ck.ck-editor__editable.ck-focused:not(.ck-editor__nested-editable) {
+	border-color: hsl(205, 85%, 65%);
+}

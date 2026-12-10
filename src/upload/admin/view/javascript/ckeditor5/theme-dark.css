@@ -1,0 +1,72 @@
+:root {
+	--ck-color-base-background: hsl(255, 3%, 18%);
+	--ck-color-base-foreground: hsl(255, 4%, 16%);
+	--ck-color-base-border: hsl(240, 5%, 40%);
+	--ck-color-base-border-light: hsl(240, 5%, 34%);
+	--ck-color-base-text: hsl(0, 0%, 98%);
+	--ck-color-base-hover: hsl(255, 4%, 16%);
+	--ck-color-base-hover-strong: hsl(240, 4%, 24%);
+	--ck-color-base-selected: hsl(208, 40%, 20%);
+	--ck-color-base-selected-hover: hsl(208, 42%, 24%);
+	--ck-color-base-action: hsl(168, 76%, 42%);
+	--ck-color-base-action-hover: hsl(168, 76%, 38%);
+	--ck-color-base-action-muted: hsl(208, 40%, 20%);
+	--ck-color-base-action-disabled: hsl(168, 30%, 30%);
+	--ck-color-base-error: hsl(10, 90%, 62%);
+	--ck-color-base-error-shadow: hsla(10, 90%, 62%, .3);
+	--ck-color-base-focus: hsl(208, 90%, 62%);
+	--ck-color-base-focus-shadow: hsla(208, 90%, 62%, .4);
+	--ck-color-surface-inverse: hsl(252, 7%, 14%);
+	--ck-color-text-inverse: hsl(0, 0%, 100%);
+	--ck-color-text-secondary: hsl(0, 0%, 86%);
+	--ck-color-text-disabled: hsl(0, 0%, 78%);
+	--ck-color-text-accent: hsl(205, 100%, 74%);
+	--ck-color-interactive-active-surface: hsl(255, 4%, 14%);
+	--ck-color-surface-skeleton: hsl(255, 4%, 16%);
+	--ck-color-surface-skeleton-highlight: hsl(240, 4%, 24%);
+	--ck-color-interactive-disabled-surface: hsl(255, 4%, 21%);
+	--ck-color-interactive-focus-border-coordinates: 208, 90%, 62%;
+	--ck-color-border-container: hsl(240, 5%, 40%);
+	--ck-color-border-control: hsl(240, 5%, 40%);
+	--ck-color-border-subtle: hsl(240, 5%, 34%);
+	--ck-color-surface-container: hsl(255, 4%, 16%);
+	--ck-color-surface-control: hsl(255, 3%, 22%);
+	--ck-editor-frame-border-color: hsl(240, 5%, 40%);
+	--ck-style-panel-button-hover-label-background: hsl(240, 4%, 30%);
+	--ck-style-panel-button-hover-border-color: hsl(240, 5%, 55%);
+	--ck-button-on-disabled-background-color: hsl(255, 4%, 21%);
+	--ck-accessibility-help-dialog-code-background-color: hsl(255, 4%, 16%);
+	--ck-dialog-shadow: 0 10px 24px 2px hsla(0, 0%, 0%, .35);
+	--ck-widget-hover-border-color: hsl(43, 100%, 68%);
+	--ck-color-link-default: hsl(190, 100%, 75%);
+}
+
+
+.ck.ck-toolbar {
+	border: 1px solid hsl(240, 5%, 40%);
+}
+
+.ck.ck-toolbar .ck-button:not(.ck-disabled),
+.ck.ck-toolbar .ck-dropdown__button {
+	border: 1px solid hsl(240, 5%, 36%);
+}
+
+.ck.ck-dropdown__panel,
+.ck.ck-balloon-panel {
+	border: 1px solid hsl(240, 5%, 40%);
+}
+
+.ck.ck-editor__editable:not(.ck-editor__nested-editable) {
+	border: 1px solid hsl(240, 5%, 40%);
+}
+
+.ck.ck-editor__editable:not(.ck-editor__nested-editable),
+.ck.ck-editor__editable:not(.ck-editor__nested-editable) .ck-editor__nested-editable {
+	--ck-color-base-background: hsl(0, 0%, 100%);
+	--ck-color-base-foreground: hsl(0, 0%, 98%);
+	--ck-color-base-border: hsl(0, 0%, 80%);
+	--ck-color-base-text: hsl(0, 0%, 20%);
+	--ck-color-text-placeholder: hsl(0, 0%, 55%);
+	background: hsl(0, 0%, 100%);
+	color: hsl(0, 0%, 20%);
+}

@@ -1,0 +1,7 @@
+CKEditor 5 (events) - OpenCart 3 / ocStore / LiveStore module
+
+Module code (admin controller, language files, template, opencart.js, summernote-shim.js, theme-*.css):
+GNU General Public License, version 2 or (at your option) any later version. See COPYING.GPL.
+
+Bundled CKEditor 5 (ckeditor5.umd.js, ckeditor5.css, translations/*.umd.js):
+GNU General Public License, version 2 or later, used with licenseKey 'GPL'. See LICENSE.md and COPYING.GPL.
