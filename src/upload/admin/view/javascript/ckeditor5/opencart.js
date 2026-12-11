@@ -27,6 +27,12 @@
 			success: function (html) {
 				$('body').append('<div id="modal-image" class="modal">' + html + '</div>');
 
+				if (document.querySelector('.ck-fullscreen')) {
+					$('#modal-image').css('z-index', 10050).one('shown.bs.modal', function () {
+						$('.modal-backdrop').last().css('z-index', 10040);
+					});
+				}
+
 				$('#modal-image').modal('show');
 
 				$('#modal-image').delegate('a.thumbnail', 'click', function (e) {
